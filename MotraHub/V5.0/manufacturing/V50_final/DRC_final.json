@@ -1,0 +1,286 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T05:57:13",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "MotraHub-8PORT-V5.0.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM2",
+                    "pos": {
+                        "x": 111.1,
+                        "y": 31.8
+                    },
+                    "uuid": "02760980-9237-4310-950f-4eb85acc807e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM0",
+                    "pos": {
+                        "x": 47.1,
+                        "y": 36.6
+                    },
+                    "uuid": "39c96b23-5eaf-4ed7-9624-a528eeca98af"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM6",
+                    "pos": {
+                        "x": 113.1,
+                        "y": 96.7
+                    },
+                    "uuid": "3eefe1e2-ec31-4d82-acc1-e27ee6259abf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM3",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 36.6
+                    },
+                    "uuid": "3f1da165-f164-4745-a82f-9d522224003f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM4",
+                    "pos": {
+                        "x": 49.1,
+                        "y": 96.7
+                    },
+                    "uuid": "4de99be3-9742-4841-bda2-0fd8b99e7ec2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF7",
+                    "pos": {
+                        "x": 144.799999,
+                        "y": 94.1
+                    },
+                    "uuid": "585bd173-81df-4210-93a9-8e7c8103193e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF1",
+                    "pos": {
+                        "x": 79.1,
+                        "y": 34.2
+                    },
+                    "uuid": "62604f70-44ba-4b4d-b87d-ca012c6bf15c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF5",
+                    "pos": {
+                        "x": 81.1,
+                        "y": 94.3
+                    },
+                    "uuid": "7671116f-44a0-46bd-a44e-9aa3b303d795"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF3",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 34.2
+                    },
+                    "uuid": "7e8bfa9b-9fe9-4a66-867f-8d84c0b216d0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM1",
+                    "pos": {
+                        "x": 79.1,
+                        "y": 36.6
+                    },
+                    "uuid": "95593d33-d7f2-4f15-90d5-a9e2d154eba7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF2",
+                    "pos": {
+                        "x": 111.1,
+                        "y": 34.2
+                    },
+                    "uuid": "bde0cad6-c62c-4c63-9aee-91c4bd42de2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM7",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 90.8
+                    },
+                    "uuid": "bea38a2f-81db-437c-843b-06b404ca339c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPM5",
+                    "pos": {
+                        "x": 81.1,
+                        "y": 96.7
+                    },
+                    "uuid": "cc0e4a70-be8e-41c0-9697-5b1cb8857f1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF4",
+                    "pos": {
+                        "x": 49.1,
+                        "y": 94.3
+                    },
+                    "uuid": "cd981add-5e59-4014-9980-c7df0e7c6f69"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF0",
+                    "pos": {
+                        "x": 47.1,
+                        "y": 34.2
+                    },
+                    "uuid": "f5477e4d-0d29-4739-a288-e69d01ba0732"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "封装 'TestPoint_1.0mm' 与库 'CTRL-8PORT' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 TPF6",
+                    "pos": {
+                        "x": 113.1,
+                        "y": 94.3
+                    },
+                    "uuid": "fab744c3-d921-4b12-b083-ae97da0c8368"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}
