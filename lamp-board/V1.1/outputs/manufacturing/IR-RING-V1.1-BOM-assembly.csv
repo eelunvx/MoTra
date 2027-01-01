@@ -1,0 +1,45 @@
+﻿Comment,Designator,Footprint,Quantity,LCSC Part #,Notes
+470uF/50V,"C_BULK1,C_BULK2",CP_Elec_10x10.5,2,,LCSC Part # 待采购确认后补填
+1nF,"C_COMP_A1,C_COMP_B1,C_CSP_A1,C_CSP_B1",C_0603_1608Metric,4,,LCSC Part # 待采购确认后补填
+100nF,"C_DBG1,C_DIG2,C_DVDT1,C_U5,C_U6,C_U7,C_U8,C_U9",C_0603_1608Metric,8,,LCSC Part # 待采购确认后补填
+4.7uF/10V,"C_DIG1,C_LDO_OUT1",C_0603_1608Metric,2,,LCSC Part # 待采购确认后补填
+10uF/50V,"C_IN1,C_VLIM1",C_0805_2012Metric,2,,LCSC Part # 待采购确认后补填
+100nF/50V,"C_IN2,C_VIN_A2,C_VIN_B2",C_0603_1608Metric,3,,LCSC Part # 待采购确认后补填
+1uF/50V,C_LDO_IN1,C_0805_2012Metric,1,,LCSC Part # 待采购确认后补填
+2.2uF/50V,"C_LED_A1,C_LED_B1,C_VIN_A1,C_VIN_B1",C_0805_2012Metric,4,,LCSC Part # 待采购确认后补填
+3.9nF C0G,C_OS1,C_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+2.7nF,C_OSC1,C_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+10nF,C_SHDN1,C_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+100pF,C_STB1,C_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+1uF/10V,"C_VCC_A1,C_VCC_B1",C_0603_1608Metric,2,,LCSC Part # 待采购确认后补填
+SFH 4715AS A01,"D1,D2,D3,D4,D5,D6,D7,D8",LED_SFH_4715AS_A01,8,,LCSC Part # 待采购确认后补填
+V8PM10S-M3/I,"D10,D9",TO-277A,2,,LCSC Part # 待采购确认后补填
+BAT54,D_OSC1,D_SOD-323,1,,LCSC Part # 待采购确认后补填
+SMBJ24A,D_TVS1,D_SMB,1,,LCSC Part # 待采购确认后补填
+PESD5V0S1BA,"ESD1,ESD2",D_SOD-323,2,,LCSC Part # 待采购确认后补填
+0.75A 63V slow-blow 1206,F1,Fuse_1206_3216Metric,1,,LCSC Part # 待采购确认后补填
+10uH Isat>=3.5A Irms>=3A,"L1,L2",L_Bourns_SRP7028A_7.3x6.6mm,2,,LCSC Part # 待采购确认后补填
+10k 0.5W,R_BLEED1,R_1206_3216Metric,1,,LCSC Part # 待采购确认后补填
+100R,"R_COMP_A1,R_COMP_B1,R_CSP_A1,R_CSP_B1,R_DBG_SER1,R_STB_SER1",R_0603_1608Metric,6,,LCSC Part # 待采购确认后补填
+100k,"R_DBG_PD1,R_STB_PD1",R_0603_1608Metric,2,,LCSC Part # 待采购确认后补填
+28k 1%,"R_FSET_A1,R_FSET_B1",R_0603_1608Metric,2,,LCSC Part # 待采购确认后补填
+0R,"R_GNDA1,R_GNDB1,R_GNDL1",R_0603_1608Metric,3,,LCSC Part # 待采购确认后补填
+26.7k 1%,R_ILIM1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+53.6k 1%,R_LDO1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+100k 1%,R_LDO2,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+1M,"R_LDO_EN1,R_SHDN1",R_0603_1608Metric,2,,LCSC Part # 待采购确认后补填
+105k 1%,R_OS1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+1k,R_OSC1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+30k,R_OSC2,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+14.7k 1%,R_OV1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+200mOhm 1% 0.5W,"R_S1A1,R_S1B1,R_S2A1,R_S2B1",R_1206_3216Metric,4,,LCSC Part # 待采购确认后补填
+287k 1%,R_UV1,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+8.25k 1%,R_UV2,R_0603_1608Metric,1,,LCSC Part # 待采购确认后补填
+TPS922055DMT,"U1,U2",VSON-14-1EP_3x4.45mm_P0.65mm_EP1.6x4.2mm,2,,LCSC Part # 待采购确认后补填
+TPS26625,U3,VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm,1,,LCSC Part # 待采购确认后补填
+TPS7A4001DGNR,U4,Texas_DGN0008B_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x3mm_Mask1.88x1.98mm,1,,LCSC Part # 待采购确认后补填
+SN74LVC1G123,U5,VSSOP-8_2.3x2mm_P0.5mm,1,,LCSC Part # 待采购确认后补填
+SN74LVC1G08,U6,SOT-23-5,1,,LCSC Part # 待采购确认后补填
+SN74LVC2G32,U7,VSSOP-8_2.3x2mm_P0.5mm,1,,LCSC Part # 待采购确认后补填
+SN74LVC1G04,U8,SOT-23-5,1,,LCSC Part # 待采购确认后补填
+SN74LVC1G14,U9,SOT-23-5,1,,LCSC Part # 待采购确认后补填

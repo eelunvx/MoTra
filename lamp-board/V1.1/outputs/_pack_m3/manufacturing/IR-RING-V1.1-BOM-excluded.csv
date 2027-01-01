@@ -1,0 +1,14 @@
+﻿Designator,Value,Footprint,Category,Handling
+J1,JST-XH B4B-XH-A 4-pin keyed,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,THT-connector,JST-XH 通孔插座，后焊/手工插件
+R_OPT_A1,0.4R 1% DNP,R_0805_2012Metric,DNP,不贴（BOM/CPL 均排除）
+R_OPT_B1,0.4R 1% DNP,R_0805_2012Metric,DNP,不贴（BOM/CPL 均排除）
+TP1,20V_IR,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP2,V_LIMITED,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP3,1V8_IR,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP4,STROBE_LIM,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP5,ADIM,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP6,DRV_EN,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP7,LED_A_K,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP8,SW_A,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP9,IGND,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件
+TP10,LED_B_K,TestPoint_Pad_D1.0mm,TestPoint-pad,裸露测试焊盘，无器件

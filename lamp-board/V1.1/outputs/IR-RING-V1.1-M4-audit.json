@@ -1,0 +1,43 @@
+{
+  "project": "IR-RING-V1.1",
+  "phase": "M4-manual-rework (partial closure / review package)",
+  "date": "2026-12-31",
+  "board": "kicad/IR-RING-V1.1.kicad_pcb",
+  "drc": {
+    "violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "source": "outputs/IR-RING-V1.1-M4-DRC.json"
+  },
+  "board_stats": {
+    "tracks": 1453,
+    "tracks_F_Cu": 600,
+    "tracks_B_Cu": 853,
+    "vias": 114,
+    "via_types": {"0.60/0.30": 110, "0.80/0.40": 2, "0.90/0.45": 2},
+    "min_track_width_mm": 0.15,
+    "IGND_F_Cu_outlines": 10,
+    "IGND_F_Cu_area_mm2": 1283.8,
+    "IGND_B_Cu_outlines": 14,
+    "IGND_B_Cu_area_mm2": 1206.6
+  },
+  "completed_changes": [
+    "SW_A: replaced residual 0.15 mm segments with 1.0 mm main / 0.65 mm neck / 0.25 mm TP branch, B.Cu, 0 vias",
+    "SW_B: replaced residual 0.15 mm segments and removed 4 layer-change vias; routed B.Cu 1.0 mm with 0.5 mm neck, 0 vias",
+    "SW_B corridor opened under U2: shifted horizontal SW_B run to y=-1.62 mm and added U2 IGND island stitching via at (-20.75,-2.80) plus B.Cu 0.30 mm tie",
+    "CSN_B rerouted around new SW_B; COMP_B, LED_B_K, V_LIMITED branch and IGND cleanup rerouted with DRC clean",
+    "Silkscreen legends added on F.Silkscreen: IR-RING V1.1, REV V1.1 2026-12, 850nm IR warning, J1 pin legend",
+    "Gerber job metadata corrected: Revision V1.1, Finish HAL lead-free (LF-HASL)",
+    "Final Gerber/drill/CPL regenerated from M4 board; assembly BOM/CPL split regenerated (87 SMT rows, 79 bottom + 8 top, J1 THT separate)",
+    "Final 3D top/bottom renders regenerated"
+  ],
+  "open_items": [
+    "20V_IR: 42.80 mm total, 38.36 mm (89.6%) still 0.15 mm",
+    "20V_FUSED: 63.60 mm total, 57.24 mm (90.0%) still 0.15 mm",
+    "V_LIMITED: 187.73 mm total, 116.92 mm (62.3%) still 0.15 mm; 7 vias remain",
+    "LDO_FB: 52.66 mm total, 4 vias; R_LDO1/R_LDO2 not relocated (dense B.Cu around U4.2 blocks placement without ripping up 1V8_IR/IGND/DGND ring)",
+    "BOM LCSC Part # column remains blank pending verified supplier part numbers; critical part checks (SFH 4715AS A01 high-pulse, TPS922055 not 054) still require sourcing confirmation",
+    "External confirmations remain open: CAM-CARRIER J4 vs J1 JST-XH, LT-9281 STROBE output type, back-side stack clearance >=14 mm, TPS922055DMT footprint"
+  ],
+  "review_recommendation": "Do not release to PCB fabrication against the P0/P1 bar until 20V_IR, 20V_FUSED, V_LIMITED trunk widths and LDO_FB relocation are closed or explicitly waived."
+}

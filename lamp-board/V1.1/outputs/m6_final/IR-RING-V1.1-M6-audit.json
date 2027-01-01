@@ -1,0 +1,172 @@
+{
+  "board": "IR-RING-V1.1-M6",
+  "generated": "2027-01-01",
+  "status": "M6 local re-place + rip-up/reroute candidate; DRC clean; 20V main trunks widened and V_LIMITED rail widened/via reduced",
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "track_count": 1401,
+  "track_count_F": 593,
+  "track_count_B": 808,
+  "via_count": 113,
+  "min_track_width_mm": 0.15,
+  "moves": {
+    "F1": "x -0.2 mm, y +0.8 mm (B.Cu)",
+    "R_UV1": "y +0.4 mm (B.Cu)",
+    "OVP_FD_via": "(-5.28,23.05) -> (-5.28,23.50)"
+  },
+  "manufacturing": {
+    "pcb_layers": 2,
+    "board_thickness_mm": 1.6,
+    "finish": "HAL lead-free",
+    "revision": "V1.1",
+    "pth_holes": 117,
+    "npth_holes": 4,
+    "smd_placements": 87,
+    "tht_manual": 1
+  },
+  "nets": {
+    "20V_IR": {
+      "segments": 12,
+      "length_mm": 43.75,
+      "vias": 1,
+      "layers_mm": {
+        "F": 19.18,
+        "B": 24.57
+      },
+      "widths_mm": {
+        "0.15": 19.18,
+        "0.38": 1.8,
+        "0.5": 19.66,
+        "0.8": 3.12
+      },
+      "pct_015": 43.8
+    },
+    "20V_FUSED": {
+      "segments": 24,
+      "length_mm": 43.7,
+      "vias": 0,
+      "layers_mm": {
+        "B": 43.7
+      },
+      "widths_mm": {
+        "0.15": 28.09,
+        "0.4": 6.8,
+        "0.5": 2.65,
+        "0.6": 2.01,
+        "0.8": 4.14
+      },
+      "pct_015": 64.3
+    },
+    "V_LIMITED": {
+      "segments": 117,
+      "length_mm": 189.45,
+      "vias": 6,
+      "layers_mm": {
+        "F": 64.96,
+        "B": 124.49
+      },
+      "widths_mm": {
+        "0.15": 93.68,
+        "0.25": 0.23,
+        "0.4": 6.33,
+        "0.6": 15.37,
+        "0.8": 44.57,
+        "0.9": 4.2,
+        "1.0": 25.06
+      },
+      "pct_015": 49.5
+    },
+    "LDO_FB": {
+      "segments": 4,
+      "length_mm": 5.62,
+      "vias": 0,
+      "layers_mm": {
+        "B": 5.62
+      },
+      "widths_mm": {
+        "0.25": 5.62
+      },
+      "pct_015": 0.0
+    },
+    "UVLO_FD": {
+      "segments": 6,
+      "length_mm": 12.92,
+      "vias": 0,
+      "layers_mm": {
+        "B": 12.92
+      },
+      "widths_mm": {
+        "0.15": 12.92
+      },
+      "pct_015": 100.0
+    },
+    "OVP_FD": {
+      "segments": 20,
+      "length_mm": 54.42,
+      "vias": 2,
+      "layers_mm": {
+        "F": 12.48,
+        "B": 41.94
+      },
+      "widths_mm": {
+        "0.15": 54.42
+      },
+      "pct_015": 100.0
+    },
+    "SHDN_FD": {
+      "segments": 9,
+      "length_mm": 12.34,
+      "vias": 0,
+      "layers_mm": {
+        "B": 12.34
+      },
+      "widths_mm": {
+        "0.15": 12.34
+      },
+      "pct_015": 100.0
+    },
+    "RTN_U3": {
+      "segments": 22,
+      "length_mm": 22.8,
+      "vias": 0,
+      "layers_mm": {
+        "B": 22.8
+      },
+      "widths_mm": {
+        "0.15": 14.45,
+        "0.6": 8.34
+      },
+      "pct_015": 63.4
+    },
+    "SW_A": {
+      "segments": 7,
+      "length_mm": 17.05,
+      "vias": 0,
+      "layers_mm": {
+        "B": 17.05
+      },
+      "widths_mm": {
+        "0.25": 6.57,
+        "0.65": 3.08,
+        "1.0": 7.39
+      },
+      "pct_015": 0.0
+    },
+    "SW_B": {
+      "segments": 9,
+      "length_mm": 18.64,
+      "vias": 0,
+      "layers_mm": {
+        "B": 18.64
+      },
+      "widths_mm": {
+        "0.5": 1.13,
+        "1.0": 17.51
+      },
+      "pct_015": 0.0
+    }
+  }
+}

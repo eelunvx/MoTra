@@ -1,0 +1,26 @@
+ERC report (2026-12-31T21:08:39, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+
+***** Sheet /01_IN_PROTECTION/
+
+***** Sheet /02_BULK_LDO_1V8/
+
+***** Sheet /03_STROBE_LOGIC/
+
+***** Sheet /04_DBG_OSC_LOGIC/
+
+***** Sheet /05_DRIVER_A/
+
+***** Sheet /06_DRIVER_B/
+
+***** Sheet /07_LED_STRINGS/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

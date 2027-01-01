@@ -1,0 +1,7827 @@
+(export
+	(version "E")
+	(design
+		(source "E:\\workspace20261221\\Doubao\\AsterTrack\\hardware\\IR-RING\\V1.1\\kicad\\IR-RING-V1.1.kicad_sch")
+		(date "2026-12-31T20:59:17")
+		(tool "Eeschema 10.0.9")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "IR-RING-V1.1.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/01_IN_PROTECTION/")
+			(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "01_IN_PROTECTION.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/02_BULK_LDO_1V8/")
+			(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "02_BULK_LDO_1V8.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/03_STROBE_LOGIC/")
+			(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "03_STROBE_LOGIC.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/04_DBG_OSC_LOGIC/")
+			(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "04_DBG_OSC_LOGIC.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "6")
+			(name "/05_DRIVER_A/")
+			(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "05_DRIVER_A.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "7")
+			(name "/06_DRIVER_B/")
+			(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "06_DRIVER_B.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "8")
+			(name "/07_LED_STRINGS/")
+			(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "07_LED_STRINGS.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C_DVDT1")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "addcba73-631e-57ad-b93b-cfbee752e081")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_IN1")
+			(value "10uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "3d700ea2-08d5-57bb-b2df-85805d7c1b86")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_IN2")
+			(value "100nF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "e8f2bb24-b2af-58de-aba5-cfbffde9ef64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_SHDN1")
+			(value "10nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "17c8dff2-13f6-5c46-97fa-ece0bb0f5269")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D_TVS1")
+			(value "SMBJ24A")
+			(footprint "Diode_SMD:D_SMB")
+			(fields
+				(field
+					(name "Footprint") "Diode_SMD:D_SMB")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "DIODE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "dc0827a2-2a60-5ba4-a3e8-0fe6512b7825")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "0.75A 63V slow-blow 1206")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "FUSE")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "d795f904-3e8c-5d4b-a9a1-d7bcbacfc9a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "JST-XH B4B-XH-A 4-pin keyed")
+			(footprint "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+			(fields
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "CONN4")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "e836680d-dc36-54be-b9c8-625809721df2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_ILIM1")
+			(value "26.7k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "174e7afa-3090-5c30-bb9b-4c63625280b5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OV1")
+			(value "14.7k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "900337a3-10e2-578b-861f-a7102f588d2d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_SHDN1")
+			(value "1M")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "54fb37f8-669a-57b3-97cf-9dfc041f18b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_UV1")
+			(value "287k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "45de5c79-fca6-56cb-a71f-b63be4fc2c22")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_UV2")
+			(value "8.25k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "76b06ada-0ce8-59ed-b984-65c5017dff3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "20V_IR")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "7d27dd06-a31b-5ae4-832c-2d69d0a8335f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP9")
+			(value "IGND")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "39f56031-2579-525b-b31a-551370abcd6f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "TPS26625")
+			(footprint "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TPS26625")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "01_IN_PROTECTION")
+			)
+			(property
+				(name "Sheetfile")
+				(value "01_IN_PROTECTION.kicad_sch")
+			)
+			(sheetpath
+				(names "/01_IN_PROTECTION/")
+				(tstamps "/1f2d741f-a64f-5b32-a02b-5ea4ade9056a/")
+			)
+			(tstamps "1b301902-c97f-5f62-87b0-7c9173dd6334")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_BULK1")
+			(value "470uF/50V")
+			(footprint "Capacitor_SMD:CP_Elec_10x10.5")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:CP_Elec_10x10.5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "d3a29831-cf4b-5e2f-81c2-840984bcba34")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_BULK2")
+			(value "470uF/50V")
+			(footprint "Capacitor_SMD:CP_Elec_10x10.5")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:CP_Elec_10x10.5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "b31e11f5-63b6-56db-be4e-d55e08083d36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_DIG1")
+			(value "4.7uF/10V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "24802453-d6b8-5572-a9be-c06e77008808")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_DIG2")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "1f6a018a-bef8-574a-98e2-6d5e27ba66f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_LDO_IN1")
+			(value "1uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "d2604fdd-5490-5aae-ae5c-b5980e38fd83")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_LDO_OUT1")
+			(value "4.7uF/10V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "d9dceb9e-ffb4-51c1-9816-6d15577db185")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VLIM1")
+			(value "10uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "b6c2005a-c70d-5cb3-ba37-0c717e4931f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_BLEED1")
+			(value "10k 0.5W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "2eaf4e3d-ffcd-5e03-a166-e781db8b4e99")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_GNDL1")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "407049a6-8e23-5a92-be1c-677e0638d556")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_LDO1")
+			(value "53.6k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "ce15638e-133d-5d26-b39a-1f843296bb87")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_LDO2")
+			(value "100k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "687a1175-f49f-5df9-956b-78a2a0fec3aa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_LDO_EN1")
+			(value "1M")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "3f34e0dc-a8dc-5fc6-ac10-bfbf127ca69a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "V_LIMITED")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "78fb86b2-4fe3-50c6-b3da-362bb46bf1d7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "1V8_IR")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "007f45ea-0076-5dbb-a87d-5e7baa449f1f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "TPS7A4001DGNR")
+			(footprint "Package_SO:Texas_DGN0008B_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x3mm_Mask1.88x1.98mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:Texas_DGN0008B_VSSOP-8-1EP_3x3mm_P0.65mm_EP2x3mm_Mask1.88x1.98mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TPS7A4001")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "02_BULK_LDO_1V8")
+			)
+			(property
+				(name "Sheetfile")
+				(value "02_BULK_LDO_1V8.kicad_sch")
+			)
+			(sheetpath
+				(names "/02_BULK_LDO_1V8/")
+				(tstamps "/448ec17c-3217-5437-9829-a272b8394fcc/")
+			)
+			(tstamps "30d6c724-6fe6-5977-b8c5-43f9650d0c81")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_OS1")
+			(value "3.9nF C0G")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "e464344a-6e1e-59f0-ab01-9c8ff967061b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_STB1")
+			(value "100pF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "2329b159-c06b-52a1-85e8-fffe35e7ca19")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_U5")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "3d585ad7-c93f-56be-8fe4-8f80e18590f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_U6")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "0ad6c248-95a4-5664-bf67-ccaaba6372b5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "ESD1")
+			(value "PESD5V0S1BL")
+			(footprint "Diode_SMD:D_SOD-323")
+			(fields
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "DIODE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "416fb7cc-fd3e-52a5-89fb-feabf927d06b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OS1")
+			(value "105k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "e48584c6-8358-55d9-a64b-bdfc0fce47da")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_STB_PD1")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "96e8f9f7-f84c-5aec-a0af-8faf3cebb5a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_STB_SER1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "6729150f-2590-5766-9786-03a98e8f095e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "STROBE_LIM")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "018e397c-7e54-5bfc-a98f-53668d068804")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U5")
+			(value "SN74LVC1G123")
+			(footprint "Package_SO:VSSOP-8_2.3x2mm_P0.5mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:VSSOP-8_2.3x2mm_P0.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "74LVC1G123")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "c15db81b-558a-518b-97fe-a673ea060c12")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U6")
+			(value "SN74LVC1G08")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "74LVC1G08")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "03_STROBE_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "03_STROBE_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/03_STROBE_LOGIC/")
+				(tstamps "/6cfae319-c127-5650-aa73-28985d4e44be/")
+			)
+			(tstamps "479643f3-8f83-524b-a892-677024b5280c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_DBG1")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "1e37d15f-ab05-5241-a0e5-5a363d97404e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_OSC1")
+			(value "2.7nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "2452467c-e029-546b-a823-2e1e4268e4a2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_U7")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "d31d9b6a-5970-505c-aed5-3fefd27b1c14")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_U8")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "f6f39654-2975-56a3-a38b-f87075f6e558")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_U9")
+			(value "100nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "c1d461ea-2538-5af9-be29-4cc8dc8266ec")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D_OSC1")
+			(value "BAT54")
+			(footprint "Diode_SMD:D_SOD-323")
+			(fields
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "DIODE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "60ee316d-a41e-5d23-88b5-f8a8311bd45a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "ESD2")
+			(value "PESD5V0S1BL")
+			(footprint "Diode_SMD:D_SOD-323")
+			(fields
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "DIODE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "344f2cf1-ce9e-55d7-8bee-7eb0c8a6cde1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_DBG_PD1")
+			(value "100k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "db2cd6c9-e56a-5129-b9b2-be3fe3fae195")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_DBG_SER1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "ba0a4232-d1da-5361-ba30-58a1ca88d9a7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OSC1")
+			(value "1k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "9d835741-39d7-54ac-950c-b722efd2f4b3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OSC2")
+			(value "30k")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "ec3715fb-ab33-5665-a34e-d6c95d28fb14")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "ADIM")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "0c71a607-ab37-5687-8828-6b4d75ca339b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "DRV_EN")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "a667942c-d6ce-5d5e-ab4c-037b7f593b69")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U7")
+			(value "SN74LVC2G32")
+			(footprint "Package_SO:VSSOP-8_2.3x2mm_P0.5mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SO:VSSOP-8_2.3x2mm_P0.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "74LVC2G32")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "a360411e-8a12-5045-a3b4-2d2943c18084")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U8")
+			(value "SN74LVC1G04")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "74LVC1G04")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "e2bc6976-ed3d-5659-8bab-bff3b4815a10")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U9")
+			(value "SN74LVC1G14")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "74LVC1G14")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_DBG_OSC_LOGIC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_DBG_OSC_LOGIC.kicad_sch")
+			)
+			(sheetpath
+				(names "/04_DBG_OSC_LOGIC/")
+				(tstamps "/fbe38e88-056d-5556-92b9-1e664f7312b7/")
+			)
+			(tstamps "7fc42a9e-3929-5872-93ab-28ea59c6fa36")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_COMP_A1")
+			(value "1nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "4bd561f0-d826-5837-838e-c823e5bbed03")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_CSP_A1")
+			(value "1nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "6a38ebf5-a712-5463-bc8e-d03bfa7691f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_LED_A1")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "4807aa64-4b9d-5bc4-b8d9-c0c8e7ab9b84")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VCC_A1")
+			(value "1uF/10V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "5ac88edf-9dff-53f5-9d93-ab88c03207a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VIN_A1")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "72baefdb-2868-5bb6-bb90-36a0c763c9f3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VIN_A2")
+			(value "100nF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "2d6c464a-0b37-5349-b5f5-c70ed6615b72")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D9")
+			(value "V8PM10S-M3/I")
+			(footprint "Package_TO_SOT_SMD:TO-277A")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:TO-277A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "V8PM10S")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "feeb0f0c-455b-5d23-add5-78576f10c53b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L1")
+			(value "10uH Isat>=3.5A Irms>=3A")
+			(footprint "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
+			(fields
+				(field
+					(name "Footprint") "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "aa67b98c-fc96-5b13-8269-b38fbf65b922")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_COMP_A1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "6cca3213-c3a6-5c36-8c90-75f203de1763")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_CSP_A1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "9a94f618-15bc-5687-abce-e26ab78a3981")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_FSET_A1")
+			(value "28k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "25262b23-852d-5732-805b-3afa65e5feb5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_GNDA1")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "ab2ab88e-ca8e-5b53-b2f2-450d654294ce")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OPT_A1")
+			(value "0.4R 1% DNP")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "8cb7a6e5-b070-5f2b-acb5-feec323a240f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_S1A1")
+			(value "200mOhm 1% 0.5W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "b573fd30-1237-5f0d-9489-410c0747de0a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_S2A1")
+			(value "200mOhm 1% 0.5W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "210b5fd4-d45a-5217-ae3b-05d1ceb8c6cf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP7")
+			(value "LED_A_K")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "366f52af-eef5-5c62-9e95-cb428e1bf80f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP8")
+			(value "SW_A")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "af08926e-d9da-59c3-b5a9-6f97aeeda778")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "TPS922055DMT")
+			(footprint "Package_SON:VSON-14-1EP_3x4.45mm_P0.65mm_EP1.6x4.2mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SON:VSON-14-1EP_3x4.45mm_P0.65mm_EP1.6x4.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TPS922055")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "05_DRIVER_A")
+			)
+			(property
+				(name "Sheetfile")
+				(value "05_DRIVER_A.kicad_sch")
+			)
+			(sheetpath
+				(names "/05_DRIVER_A/")
+				(tstamps "/a85213df-8624-5114-bbf8-d6960f2f40c1/")
+			)
+			(tstamps "d7f654be-b100-5ad4-b7cf-dee2c3a51dcb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_COMP_B1")
+			(value "1nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "ddbbbc3f-3c1a-5995-ba42-234c7a820a0e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_CSP_B1")
+			(value "1nF")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "9756c678-2a65-51c0-afce-ae5b164a9db6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_LED_B1")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "565fdedf-10fe-5842-9326-753b01fccaf8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VCC_B1")
+			(value "1uF/10V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "5f5095fa-c40e-527c-9d8a-ddf894f3380a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VIN_B1")
+			(value "2.2uF/50V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "bf68bab4-87a2-54d8-8d22-d94fbc277722")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C_VIN_B2")
+			(value "100nF/50V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "5f0d9d6d-507a-521c-98eb-a9e11534a008")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D10")
+			(value "V8PM10S-M3/I")
+			(footprint "Package_TO_SOT_SMD:TO-277A")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:TO-277A")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "V8PM10S")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "a02ea70f-ce5c-5e53-bacd-14bf4a968b48")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "L2")
+			(value "10uH Isat>=3.5A Irms>=3A")
+			(footprint "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
+			(fields
+				(field
+					(name "Footprint") "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "9df458ad-27f5-5b40-bded-2eaa4a9f3c1d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_COMP_B1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "b75c623b-b774-5578-86f6-652c44f7b288")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_CSP_B1")
+			(value "100R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "0e9a6c88-5bbf-5ffe-b525-c754ded4257c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_FSET_B1")
+			(value "28k 1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "c3b02b78-9acc-5017-bfa4-265e176b3017")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_GNDB1")
+			(value "0R")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "4ebcc8a1-1c25-5c72-b8a8-5a1cc9c03061")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_OPT_B1")
+			(value "0.4R 1% DNP")
+			(footprint "Resistor_SMD:R_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(property
+				(name "dnp")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "ec380ca3-52c9-5379-b93c-7721cdb53920")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_S1B1")
+			(value "200mOhm 1% 0.5W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "e45602e7-30a6-5dfa-bd2f-af1472422ccd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R_S2B1")
+			(value "200mOhm 1% 0.5W")
+			(footprint "Resistor_SMD:R_1206_3216Metric")
+			(fields
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "PASSIVE2")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "0fedf396-89c5-5ea4-ac40-e187d5240805")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TPS922055DMT")
+			(footprint "Package_SON:VSON-14-1EP_3x4.45mm_P0.65mm_EP1.6x4.2mm")
+			(fields
+				(field
+					(name "Footprint") "Package_SON:VSON-14-1EP_3x4.45mm_P0.65mm_EP1.6x4.2mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TPS922055")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "06_DRIVER_B")
+			)
+			(property
+				(name "Sheetfile")
+				(value "06_DRIVER_B.kicad_sch")
+			)
+			(sheetpath
+				(names "/06_DRIVER_B/")
+				(tstamps "/10ebf6ab-7902-560f-b4cd-1505a95ed9ae/")
+			)
+			(tstamps "f7d274bc-c33a-5ee8-88d3-637df471c4e3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "d5f4cc12-8eee-5309-921a-b248bcc2d847")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "5d96d540-1dcf-5151-b92b-8d88c1d8731c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "76ae35b9-3c61-562e-af00-4568579c5b6e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "4b29dd98-512c-5f3b-ba4a-29c3c9aabf3a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "d6fe2f76-3d82-5987-b273-98d1e8fb729a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D6")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "855869cc-da0a-5741-b710-e9269e23197e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D7")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "c6f1be66-a29d-5689-9bad-4fa435e6c87a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D8")
+			(value "SFH 4715AS A01")
+			(footprint "IRRING:LED_SFH_4715AS_A01")
+			(fields
+				(field
+					(name "Footprint") "IRRING:LED_SFH_4715AS_A01")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "LED_A01")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "66e2aecf-fb8d-5d33-8bac-d72a1dd5431b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "C")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP10")
+			(value "LED_B_K")
+			(footprint "TestPoint:TestPoint_Pad_D1.0mm")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "IRRING")
+				(part "TP")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "07_LED_STRINGS")
+			)
+			(property
+				(name "Sheetfile")
+				(value "07_LED_STRINGS.kicad_sch")
+			)
+			(sheetpath
+				(names "/07_LED_STRINGS/")
+				(tstamps "/ae51cc71-ef34-5848-ae67-e82386a20e67/")
+			)
+			(tstamps "e269248e-eb5a-5408-bf85-0f51817591e7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "IRRING")
+			(part "74LVC1G04")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "74LVC1G08")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G08")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "74LVC1G123")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G123")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "CLR")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Q")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Cext")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Rext/Cext")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "74LVC1G14")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC1G14")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Y")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "74LVC2G32")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LVC2G32")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "1B")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "2Y")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "2A")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "2B")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "1Y")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "CONN4")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "CONN4")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "DIODE2")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "DIODE2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "FUSE")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "FUSE")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "LED_A01")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LED_A01")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "A2")
+					(name "A2")
+					(type "passive")
+				)
+				(pin
+					(num "C")
+					(name "C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "PASSIVE2")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "PASSIVE2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "TP")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TP")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "TPS26625")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS26625")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IN")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "UVLO")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "OVP")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SHDN")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "RTN")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "ILIM")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "dVdT")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "FLT")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "TPS7A4001")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS7A4001")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "FB")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "EN")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "IN")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "TPS922055")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "TPS922055")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "PGND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "AGND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VIN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VCC")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "ADIM/HD")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "EN/PWM")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "FAULT")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "TEMP")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "FSET")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "COMP")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "UVP")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "CSP")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "CSN")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "SW")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "EP")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "IRRING")
+			(part "V8PM10S")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "V8PM10S")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "K2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "IRRING")
+			(uri "${KIPRJMOD}/IRRING.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "1V8_IR")
+			(class "Default")
+			(node
+				(ref "C_DIG1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_DIG2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LDO_OUT1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_LDO1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OS1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "OUT_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "3")
+				(pinfunction "CLR_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "8")
+				(pinfunction "VCC_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "8")
+				(pinfunction "VCC_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "5")
+				(pinfunction "VCC_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "20V_FUSED")
+			(class "Default")
+			(node
+				(ref "C_IN1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_IN2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D_TVS1")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_SHDN1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_UV1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "IN_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "20V_IR")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "ADIM")
+			(class "Default")
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "ADIM/HD_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "ADIM/HD_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "3")
+				(pinfunction "2Y_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "AGND_A")
+			(class "Default")
+			(node
+				(ref "C_COMP_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VCC_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_FSET_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDA1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "AGND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "FAULT_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "TEMP_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "AGND_B")
+			(class "Default")
+			(node
+				(ref "C_COMP_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VCC_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_FSET_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDB1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "AGND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "FAULT_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "TEMP_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "COMP_A")
+			(class "Default")
+			(node
+				(ref "R_COMP_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "COMP_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "COMP_B")
+			(class "Default")
+			(node
+				(ref "R_COMP_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "COMP_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "COMP_RC_A")
+			(class "Default")
+			(node
+				(ref "C_COMP_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_COMP_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "COMP_RC_B")
+			(class "Default")
+			(node
+				(ref "C_COMP_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_COMP_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "CSN_A")
+			(class "Default")
+			(node
+				(ref "C_CSP_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OPT_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S1A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S2A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "CSN_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "CSN_B")
+			(class "Default")
+			(node
+				(ref "C_CSP_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OPT_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S1B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S2B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "CSN_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "CSP_A")
+			(class "Default")
+			(node
+				(ref "C_CSP_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_CSP_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "CSP_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "CSP_B")
+			(class "Default")
+			(node
+				(ref "C_CSP_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_CSP_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "CSP_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "DGND")
+			(class "Default")
+			(node
+				(ref "C_DBG1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_DIG1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_DIG2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LDO_OUT1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_OSC1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_STB1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U5")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U7")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U8")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_U9")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "ESD1")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "ESD2")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_DBG_PD1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDL1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_STB_PD1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "DRV_EN")
+			(class "Default")
+			(node
+				(ref "TP6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "EN/PWM_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "EN/PWM_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "7")
+				(pinfunction "1Y_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "DVDT_FD")
+			(class "Default")
+			(node
+				(ref "C_DVDT1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "dVdT_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "EN_DBG")
+			(class "Default")
+			(node
+				(ref "ESD2")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_DBG_SER1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "EN_DBG_IN")
+			(class "Default")
+			(node
+				(ref "C_DBG1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_DBG_PD1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_DBG_SER1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "FSET_A")
+			(class "Default")
+			(node
+				(ref "R_FSET_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "FSET_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "FSET_B")
+			(class "Default")
+			(node
+				(ref "R_FSET_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "FSET_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "IGND")
+			(class "Default")
+			(node
+				(ref "C_BULK1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_BULK2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_IN1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_IN2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LDO_IN1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_A2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_B2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VLIM1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D_TVS1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_BLEED1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDA1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDB1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_GNDL1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_LDO2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP9")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "PGND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "EP_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "PGND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "EP_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "9")
+				(pinfunction "EP_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "ILIM_FD")
+			(class "Default")
+			(node
+				(ref "R_ILIM1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "ILIM_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "IR_STROBE")
+			(class "Default")
+			(node
+				(ref "ESD1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_STB_SER1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "LDO_EN")
+			(class "Default")
+			(node
+				(ref "R_LDO_EN1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "EN_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "LDO_FB")
+			(class "Default")
+			(node
+				(ref "R_LDO1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_LDO2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "FB_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "LEDA_1K")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "LEDA_2K")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "LEDA_3K")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "LEDB_1K")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "LEDB_2K")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D6")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "LEDB_3K")
+			(class "Default")
+			(node
+				(ref "D6")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "LED_A_K")
+			(class "Default")
+			(node
+				(ref "C_LED_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D7")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_CSP_A1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OPT_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S1A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S2A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "LED_B_K")
+			(class "Default")
+			(node
+				(ref "C_LED_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D8")
+				(pin "C")
+				(pinfunction "C_C")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_CSP_B1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OPT_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S1B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_S2B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP10")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "OSC_DIODE")
+			(class "Default")
+			(node
+				(ref "D_OSC1")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OSC1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "OSC_NODE")
+			(class "Default")
+			(node
+				(ref "C_OSC1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D_OSC1")
+				(pin "2")
+				(pinfunction "K_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OSC2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "OSC_OUT")
+			(class "Default")
+			(node
+				(ref "R_OSC1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OSC2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "6")
+				(pinfunction "2B_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U9")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "OS_C")
+			(class "Default")
+			(node
+				(ref "C_OS1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "6")
+				(pinfunction "Cext_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "OS_Q")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "5")
+				(pinfunction "Q_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "OS_RC")
+			(class "Default")
+			(node
+				(ref "C_OS1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OS1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "7")
+				(pinfunction "Rext/Cext_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "OVP_FD")
+			(class "Default")
+			(node
+				(ref "R_OV1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_UV2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "OVP_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "RTN_U3")
+			(class "Default")
+			(node
+				(ref "C_DVDT1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_SHDN1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_ILIM1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_OV1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "EP_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "RTN_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "SHDN_FD")
+			(class "Default")
+			(node
+				(ref "C_SHDN1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_SHDN1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "SHDN_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "STROBE_IN")
+			(class "Default")
+			(node
+				(ref "C_STB1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_STB_PD1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_STB_SER1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "2")
+				(pinfunction "B_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "1")
+				(pinfunction "A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "STROBE_LIM")
+			(class "Default")
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U6")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U7")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "SW_A")
+			(class "Default")
+			(node
+				(ref "D9")
+				(pin "1")
+				(pinfunction "K1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "2")
+				(pinfunction "K2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP8")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "SW_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "SW_B")
+			(class "Default")
+			(node
+				(ref "D10")
+				(pin "1")
+				(pinfunction "K1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D10")
+				(pin "2")
+				(pinfunction "K2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "L2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "SW_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "UVLO_FD")
+			(class "Default")
+			(node
+				(ref "R_UV1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_UV2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "UVLO_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "VCC_A")
+			(class "Default")
+			(node
+				(ref "C_VCC_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "VCC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "VCC_B")
+			(class "Default")
+			(node
+				(ref "C_VCC_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "VCC_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "V_LIMITED")
+			(class "Default")
+			(node
+				(ref "C_BULK1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_BULK2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LDO_IN1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LED_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_LED_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_A1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_A2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_B1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VIN_B2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C_VLIM1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D10")
+				(pin "3")
+				(pinfunction "A_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "A1")
+				(pinfunction "A1_A1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "A2")
+				(pinfunction "A2_A2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D9")
+				(pin "3")
+				(pinfunction "A_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_BLEED1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R_LDO_EN1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "VIN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "VIN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "OUT_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "IN_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "nDBG")
+			(class "Default")
+			(node
+				(ref "U7")
+				(pin "5")
+				(pinfunction "2A_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U8")
+				(pin "4")
+				(pinfunction "Y_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U1-UVP-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "UVP_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U2-UVP-Pad11)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "UVP_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "55")
+			(name "unconnected-(U3-FLT-Pad9)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "FLT_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "56")
+			(name "unconnected-(U4-NC-Pad3)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "NC_3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "57")
+			(name "unconnected-(U4-NC-Pad6)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "NC_6")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "58")
+			(name "unconnected-(U4-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "NC_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "59")
+			(name "unconnected-(U8-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U8")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "60")
+			(name "unconnected-(U9-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "U9")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

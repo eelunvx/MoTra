@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "IRRING")(type "KiCad")(uri "${KIPRJMOD}/IRRING.kicad_sym")(options "")(descr "IR-RING V1.1 symbols"))
+)

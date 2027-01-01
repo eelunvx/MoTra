@@ -1,0 +1,98 @@
+{
+  "board": "IR-RING-V1.1-M5-candidate2",
+  "generated": "2027-01-01",
+  "status": "M5 candidate2 / LDO_FB closed, power nets partially widened; not final release",
+  "drc": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "track_count": 1423,
+  "track_count_F": 592,
+  "track_count_B": 831,
+  "via_count": 114,
+  "min_track_width_mm": 0.15,
+  "nets": {
+    "20V_IR": {
+      "segments": 11,
+      "length_mm": 42.8,
+      "vias": 1,
+      "widths_mm": {
+        "0.15": 33.9,
+        "0.3": 2.34,
+        "0.4": 2.12,
+        "0.8": 4.45
+      },
+      "pct_015": 79.2
+    },
+    "20V_FUSED": {
+      "segments": 38,
+      "length_mm": 63.6,
+      "vias": 0,
+      "widths_mm": {
+        "0.15": 44.4,
+        "0.25": 5.73,
+        "0.3": 0.89,
+        "0.4": 6.22,
+        "0.8": 6.35
+      },
+      "pct_015": 69.8
+    },
+    "V_LIMITED": {
+      "segments": 116,
+      "length_mm": 188.23,
+      "vias": 7,
+      "widths_mm": {
+        "0.15": 89.76,
+        "0.3": 0.23,
+        "0.4": 8.24,
+        "0.5": 2.99,
+        "0.6": 25.82,
+        "0.8": 48.15,
+        "0.9": 4.2,
+        "1.0": 8.84
+      },
+      "pct_015": 47.7
+    },
+    "LDO_FB": {
+      "segments": 4,
+      "length_mm": 5.62,
+      "vias": 0,
+      "widths_mm": {
+        "0.25": 5.62
+      },
+      "pct_015": 0.0
+    },
+    "SW_A": {
+      "segments": 7,
+      "length_mm": 17.05,
+      "vias": 0,
+      "widths_mm": {
+        "0.25": 6.57,
+        "0.65": 3.08,
+        "1.0": 7.39
+      },
+      "pct_015": 0.0
+    },
+    "SW_B": {
+      "segments": 9,
+      "length_mm": 18.64,
+      "vias": 0,
+      "widths_mm": {
+        "0.5": 1.13,
+        "1.0": 17.51
+      },
+      "pct_015": 0.0
+    },
+    "RTN_U3": {
+      "segments": 22,
+      "length_mm": 22.8,
+      "vias": 0,
+      "widths_mm": {
+        "0.15": 14.45,
+        "0.6": 8.34
+      },
+      "pct_015": 63.4
+    }
+  }
+}
