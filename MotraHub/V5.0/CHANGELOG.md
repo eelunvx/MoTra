@@ -1,3 +1,14 @@
+## V5.0 2027-01-01（定向重布/评审整改版）
+
+### Fixed
+- **20V 电源主干**：EXT_CONN_VBUS 全程 3.0 mm；EXT_VBUS_FUSED 主链 3.0 mm B.Cu（32.38 mm）+ 2.5 mm F.Cu Q3 汇流条，保留 F2 出口 9.26 mm 2.0 mm 短瓶颈（受 C84/C85 净空限制）；EXT_SW 主链 2.5 mm F.Cu；20V_BUS 增加 F.Cu 25.03 mm² 灌铜区（等效约 5.6 mm）接 In2.Cu 环带，剩余 0.2–0.6 mm 为 U21/电容采样；P0–P7_VCC 主干 1.0 mm；USB_VBUS_SENSE 0.4 mm、3V3_USB 0.5 mm。
+- **USB 差分**：USB_DP/USB_DM 全部 F.Cu 同层、0 过孔、0.18 mm、中心距 0.42 mm，实测 70.73/69.84 mm，主对差 0.89 mm；USB_DP_MCU 全 F.Cu；USB_DM_MCU 保留 2 过孔/B.Cu 7.67 mm 短跨接（固定布局拓扑妥协）；总长 ≤45 mm 未达成，报告如实说明。
+- **RS-422**：8 路 32 网全部 0.18 mm、对内等长 ≤1.22 mm；仍为 F.Cu+B.Cu 混合（B 段 5.66–35.28 mm/网络、2–6 过孔），未全 F.Cu，报告如实说明。
+- **丝印**：J2 改为两行 USB DATA + / MCU 3V3 ONLY；J4 改为 SYNC A/B RS-485 / TERM DNP；J13 新增 NO USB（保留 SWD 3V3 / NO J3 20V）；旧文本 0 残留；275/275 位号可见；丝印类 DRC 0。
+- **GND/线宽/铺铜**：新增 GND via 与 C102.2 GND 过孔/走线，0 unconnected；C118.2 GND 由 0.12 加宽到 0.15 mm 并改三段折线避开 C118.1/U1 pad48；全板最小线宽 0.15 mm；In2.Cu 20V_BUS 与 3V3 实测最小灌铜间距 2.51 mm ≥0.8 mm。
+- **钻孔拆分**：Drill 拆为 -PTH.drl（1130 孔）与 -NPTH.drl（22 孔），附钻孔图与 drill.rpt；删除旧混合 .drl。
+- **制造包刷新**：Gerber、DRC_final.json（正式工程目录 0 error/0 unconnected/16 有意 lib mismatch warning）、7 张渲染图、报告、README、zip 全部按最终 PCB 刷新；BOM/CPL 对照最终 PCB 275/275 0 差异。
+- **最终状态**：275 footprints / 3720 tracks / 1034 vias；PCB SHA-256 188BB921F4E9C2526D50AA7E9B2BBA66B96BDCD7A693D9F3852E6AFD2709A167；已推送 GitHub main。
 # Changelog
 
 All notable changes to MotraHub-8PORT are documented here.
@@ -56,4 +67,5 @@ All notable changes to MotraHub-8PORT are documented here.
 - 完成 EXT_ADC / U7_RX / U7_TX / U2_TX / U2_RX 剩余信号布线，全板 DRC 0 error、0 unconnected。
 - 完成 GND 缝合 via 全板铺地连接及 C118.2、U19.2、D46.3 局部地连接。
 - 交付 Gerber/Drill/BOM/CPL/DRC/渲染图制造包（83 条非电气 silk/dangling warning 保留）。
+
 
