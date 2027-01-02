@@ -1,6 +1,6 @@
 # IR-RING V1.1 工作目录
 
-**状态：M6 封板候选包已完成（2027-01-01）**：KiCad 原理图/PCB、Gerber/钻孔/CPL/BOM、正反面 3D 渲染与 M6 审核包已生成；DRC 0 违规 / 0 未连接 / 0 原理图差异。正式 `kicad/` 与 `outputs/manufacturing/` 已同步为 M6 封板候选版。
+**状态：M6 封板候选包已完成（2027-01-01）；投单前 BOM/工艺闭环已完成（2027-01-02）**：KiCad 原理图/PCB、Gerber/钻孔/CPL/BOM、正反面 3D 渲染与 M6 审核包已生成；DRC 0 违规 / 0 未连接 / 0 原理图差异。BOM-assembly 的 44/44 组 LCSC 料号已补齐，下单工艺已固化（HAL lead-free / 黑色阻焊 + 白色丝印 / 过孔盖油 / 保留 LED 开窗）。正式 `kicad/` 与 `outputs/manufacturing/` 已同步为 M6 封板候选版，PCB/Gerber/钻孔/CPL 未再改动。
 **基线规格：** `../ir-ring-v1-1-参考dacha-施工规格.md`
 
 ## 当前正式文件（M6）
@@ -10,8 +10,9 @@
 | `kicad/IR-RING-V1.1.kicad_sch` + `01..07_*.kicad_sch` | M1 冻结的层次原理图（KiCad 10） |
 | `kicad/IR-RING-V1.1.kicad_pcb` | **M6 封板候选 PCB**：2 层 55×55 mm、Ø18 中心孔、4×Ø3.2 固定孔、1.6 mm；DRC 0/0/0 |
 | `kicad/IR-RING-V1.1.kicad_pro` | 对应工程/规则文件 |
-| `outputs/manufacturing/` | 正式制造文件：9 层 Gerber + gbrjob（Revision V1.1 / HAL lead-free）、PTH 117 孔 / NPTH 4×Ø3.2 mm、CPL、SMT 装配 BOM（87 件）、排除清单 |
-| `outputs/IR-RING-V1.1-M6-封板审核包-20270101.zip` | M6 完整审核包（PCB/DRC/audit/制造文件/3D） |
+| `outputs/manufacturing/` | 正式制造文件：9 层 Gerber + gbrjob（Revision V1.1 / HAL lead-free）、PTH 117 孔 / NPTH 4×Ø3.2 mm、CPL、SMT 装配 BOM（44 组/87 颗，LCSC 44/44 已补齐）、排除清单、`IR-RING-V1.1-下单工艺与BOM采购说明.md` |
+| `outputs/IR-RING-V1.1-M6-封板审核包-20270101.zip` | M6 原始封板审核包（2027-01-01 历史快照，BOM 为空版） |
+| `outputs/IR-RING-V1.1-投单包-20270102.zip` | 投单归档包：更新后制造包（LCSC 已补齐 + 工艺说明 + 审核说明 + MANIFEST） |
 | `outputs/IR-RING-V1.1-M6-审核说明.md` | M6 改动、实测状态与残留项 |
 | `outputs/IR-RING-V1.1-M6-DRC.json` | M6 KiCad DRC：0/0/0 |
 | `outputs/IR-RING-V1.1-M6-audit.json` | M6 统计与网络线宽/过孔摘要 |
@@ -35,7 +36,9 @@
 - Gerber：F/B.Cu、F/B.Paste、F/B.Silkscreen、F/B.Mask、Edge.Cuts；gbrjob 为 Revision V1.1、HAL lead-free、2 层 1.6 mm。
 - 钻孔：PTH 117 孔（0.30 mm×110、0.40 mm×2、0.45 mm×1、0.95 mm×4），NPTH 4×Ø3.2 mm。
 - 贴装：SMT 87（bottom 78 / top 9），J1 单列手焊；`IR-RING-V1.1-CPL.csv` / `-CPL-SMT.csv` / `-CPL-hand-THT.csv` 与 `-BOM-assembly.csv` 位号一致。
-- 待确认：BOM 补齐 LCSC 料号并核对 `SFH 4715AS A01` 高脉冲版、`TPS922055`（非 054）/`TPS922055DMT`；CAM-CARRIER V1.2 J4/J1 线序、LT-9281 镜头、灯板与载板叠高 ≥14 mm；板厂 HAL lead-free、黑油白字、LED 焊盘开窗。
+- BOM：`IR-RING-V1.1-BOM-assembly.csv` 44/44 组 LCSC 已补齐（2027-01-02），J1 手焊 `C144395` 已补入 `BOM-excluded.csv`；重点核对及库存快照见 `outputs/manufacturing/IR-RING-V1.1-下单工艺与BOM采购说明.md`。
+- 下单工艺：HAL lead-free、黑色阻焊 + 白色丝印、过孔盖油、保留 LED 焊盘开窗（D1–D8 每颗 3 个 F.Mask 开窗）；2 层 1.6 mm 默认叠层外层 1 oz 不升铜厚。
+- 仍需结构确认：C_BULK1/2 选用 470uF/50V **D10×L12.5 mm**（`C22469994`），高度比封装标称 10.5 mm 多 2.0 mm，装机前确认背面净空 ≥12.5 mm；以及 CAM-CARRIER J4 与 J1 线序、LT-9281 镜头配合、灯板与载板叠高 ≥14 mm 干涉检查。
 
 ## 历史规划与审核文档
 

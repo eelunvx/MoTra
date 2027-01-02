@@ -1,5 +1,11 @@
 # IR-RING V1.1 M6 封板候选包说明（2027-01-01）
 
+## 2027-01-02 投单前闭环更新
+- `IR-RING-V1.1-BOM-assembly.csv` **44/44 组 LCSC 料号已补齐**（覆盖 SMT 87 颗，顶面 9 / 底面 78）；`J1` 手焊采购料号 `C144395` 已补入 `IR-RING-V1.1-BOM-excluded.csv`。完整逐项清单与规格/库存快照见 `manufacturing/IR-RING-V1.1-下单工艺与BOM采购说明.md`。
+- 重点核对：D1–D8=`C2900408`（OSRAM **SFH 4715AS A01**，850nm 高脉冲 A01 版，非普通 SFH 4715AS）；U1/U2=`C22360629`（**TPS922055DMTR**，055 非 054）；U3=`C2862873`（TPS26625DRCR）；U4=`C55006`（TPS7A4001DGNR）；U5=`C352969`（SN74LVC1G123**DCUR**，DCU/VSSOP-8 P0.5）；U7=`C91874`（SN74LVC2G32**DCUR**，DCU/VSSOP-8）；F1=`C54934513`（JFC1206-0750TS，0.75A 63V 慢断 1206）；L1/L2=`C2687402`（Bourns SRP7028A-100M，10uH Isat 6A / Irms 3.5A）。
+- C_BULK1/2 选用 `C22469994`（FOLLON EFVM050ADA471M10C0，470uF ±20% 50V，SMD **D10×L12.5mm**）；直径 10mm 可落原 10mm 焊盘，但高度比封装标称 10.5mm 多 **2.0mm**，投单/装机前必须确认背面净空 ≥12.5mm（若不足可评审 35V `C3350` D10×L10.2 或改结构）。
+- 下单工艺固化：2 层 1.6mm、FR4 默认叠层外层 1 oz、**HAL lead-free**、**黑色阻焊 + 白色丝印**、过孔盖油、保留 LED 焊盘开窗（D1–D8 每颗 3 个独立 F.Mask 开窗，共 24 个）；PCB/Gerber/钻孔/CPL 未改动，DRC 仍 0/0/0，PCB 规范 LF SHA-256 `c586c1eeca6bf9a3c916a61abf58b363be6afda3fd0c6dab3109449c08efe5a5` 不变。
+
 ## 结论
 **M6 局部重摆 + 拆线重布完成，DRC 0/0/0，已输出完整 M6 审核包、制造文件与正反面 3D 渲染。** 本轮真正关闭了 20V 主干、F1/U3 周边信号走廊、LDO_FB 闭环以及 V_LIMITED 的 C_BULK1↔C_BULK2 主储能回路与 1 个主干过孔；V_LIMITED 的其余 0.15 mm 逻辑/分压支路和 20V_FUSED 右侧长支路仍保留细线（详见下方残留项）。本包作为 M6 最终封板核对包，原始 `kicad/IR-RING-V1.1.kicad_pcb` 与 `outputs/manufacturing/`（M4）未覆盖，待核对后同步。
 
@@ -36,12 +42,12 @@
 - Gerber：9 个标准层（F/B.Cu、F/B.Paste、F/B.Silkscreen、F/B.Mask、Edge.Cuts），`IR-RING-V1.1-job.gbrjob`：Revision **V1.1**、Finish **HAL lead-free**、2 层、板厚 1.6 mm。
 - 钻孔：PTH **117 孔**（0.30 mm×110、0.40 mm×2、0.45 mm×1、0.95 mm×4），NPTH **4 孔**（Ø3.2 mm×4）；比 M4 少 1 个 0.30 mm 过孔，对应合并后的 V_LIMITED 过孔。
 - 贴装：SMT 贴装 87 个（bottom 78 / top 9）；J1 单列手焊；`F1`（-5.40, 18.60）与 `R_UV1`（-5.20, 21.60）坐标已同步更新，M5 的 LDO 重摆（R_LDO1/2、C_LDO_OUT1 至顶层等）也一并反映在 M6 CPL/BOM 中。
-- BOM：`IR-RING-V1.1-BOM-assembly.csv` 87 组/位号，LCSC 料号列仍为空，采购前必须补齐并核对 SFH 4715AS A01（高脉冲版）、TPS922055（非 054）/TPS922055DMT 封装一致性。
+- BOM：`IR-RING-V1.1-BOM-assembly.csv` 44 组/位号、SMT 87 颗；原始 M6 输出时 LCSC 列曾为空，**2027-01-02 已补齐 44/44**，重点核对结果见上方“投单前闭环更新”与 `manufacturing/IR-RING-V1.1-下单工艺与BOM采购说明.md`。
 
 ## 下单前仍需确认（非电子布线）
-1. BOM 补齐 LCSC 料号，重点核对 SFH 4715AS A01 与 TPS922055/TPS922055DMT。
+1. BOM LCSC 已补齐（44/44）；结构上仍需确认 C_BULK 高度 12.5mm 背面净空、J1 直插高度与灯板/载板叠高 ≥14mm。
 2. CAM-CARRIER V1.2 的 J4 与 J1 线序匹配、LT-9281 镜头配合、灯板与载板叠高 ≥14 mm 干涉检查。
-3. 板厂选项：HAL lead-free、黑油白字（减少杂散光反射干扰追踪）、LED 焊盘开窗；2 层 1.6 mm 嘉立创默认叠层不升铜厚。
+3. 板厂选项已固化：HAL lead-free、黑油白字（减少杂散光反射干扰追踪）、过孔盖油、LED 焊盘开窗保留；2 层 1.6mm 嘉立创默认叠层不升铜厚。
 
 ## 包内文件
 - `IR-RING-V1.1-M6.kicad_pcb/.kicad_pro/.kicad_prl`
