@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.3.0 — 2027-01-02
+
+首版验证板打样发布版本（90 × 90 mm，4 层 ENIG），分支 `motracam-v1.3-relayout90` 提交 `654419a`。
+
+### 封板与核验
+
+- KiCad 10.0.9 DRC：violations=0、unconnected_items=0、schematic_parity=0（沿用既有 7 项 ignored_checks）。
+- 版图：142 footprints / 543 pads / 3349 track segments（F.Cu 2056 / B.Cu 1208 / In2.Cu 85）/ 512 vias。
+- 内层：In1.Cu GND 1 个完整轮廓、0 信号走线；In2.Cu 85 段直流/低速线，5V_CM0 1 个轮廓，5V_BUCK 2 个轮廓（约 519.4 mm²，无孤立碎铜，独立核验接受）。
+- 高速：CSI 6 线 23.625 mm / 0 过孔 / 0 偏斜；USB 26.524/26.397 mm、Δ0.127 mm；SDIO F.Cu 0 过孔、最大偏斜 4.764 mm。
+- 模拟反馈：COMP_BUCK 4.515 mm、COMP_RC 1.797 mm，全程 F.Cu、0 过孔。
+- 制造包：`manufacturing/V13_final/`（11 层 Gerber + job、PTH 535 / NPTH 8 拆分钻孔、BOM 103 颗、CPL 103 行、Assembly.pdf、DRC_final.json、顶面渲染、报告、MANIFEST 与 zip）。
+
+### 首板验证重点
+
+- CAM RS-422 总长 TX 42.333/41.307 mm、RX 32.888/32.209 mm（CAM_RX_N 10.90 mm 在 In2.Cu），实测 8 MBaud / 5 m 误码率。
+- 功率线宽以 0.25 mm 为主，满载实测 U1/L1/D3、20V_PROTECTED、SW_BUCK 温升；V1.4 评估加宽至 0.5–0.8 mm。
+- 下单前确认 J1 FPC15 上接/下接与 J6 CTRL5 实物针序；并行完成 piCore-16.0.0 的 bcm2835-unicam.ko 采集验证。
+
 ## v1.2.0 — 2026-12-31
 
 首个 routed_polish 审签通过版本（90 × 80 mm，4 层）。
@@ -26,3 +45,4 @@
 - CAM_TX_P/N Δ4.97 mm、CAM_RX_P/N Δ4.83 mm（RS-422 低速，可接受）。
 - CSI_CK/D1 过孔 8/8（跨 20V 主干与 CSI 束必需，P1 保留）。
 - 4 项外部/结构确认待打样前闭环：CM0 CSI 映射（当前 D1+D2）、J1 FPC15 上下接、J6 CTRL5 型号针序、J5-L1 0.28 mm 间隙与插卡方向。
+

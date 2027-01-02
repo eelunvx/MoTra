@@ -1,55 +1,53 @@
-# MotraCAM-CARRIER-V1.2
+# MotraCAM-CARRIER-V1.3
 
-MotraCAM 相机载板（90 × 80 mm，4 层，RP/EDATEC CM0 相机 + USB-C + RS-422 + microSD + 20V/5V 电源链路）硬件设计仓库。
+MotraCAM 相机载板（90 × 90 mm，4 层，RP/EDATEC CM0 相机 + USB-C + RS-422 + microSD + 20V/5V 电源链路）。
 
-**状态：routed_polish 终审通过，已满足打样放行条件。** DRC 0 违规 / 0 未连接 / 0 原理图一致性差异；出 Gerber 打样前仍需闭环 4 项外部/结构确认（见下）。
+**状态：V1.3 首版验证板制造发布版**。已完成独立全量核验，准予进入首版验证板打样；DRC **0 violations / 0 unconnected / 0 schematic_parity**。对应分支 `motracam-v1.3-relayout90` 提交 `654419a`，正式工程位于 `kicad/V1.3/`，制造包位于 `manufacturing/V13_final/`。
 
-发布包：[Release v1.2.0](https://github.com/eelunvx/MotraCAM-CARRIER-V1.2/releases/tag/v1.2.0)
+## 最终指标（654419a）
 
-## 最终指标（routed_polish）
+- 板框 90 × 90 mm，4 层 1.6 mm FR4，外层 1 oz / 内层 0.5 oz，表面处理 **ENIG**；142 个封装全部 F.Cu（单面贴装）。
+- 走线 **3349 段**（F.Cu 2056 / B.Cu 1208 / In2.Cu 85），过孔 **512 个**（0.60/0.30 × 500、0.50/0.30 × 7、0.70/0.35 × 3、0.80/0.40 × 2），最小线宽 0.15 mm。
+- 内层：In1.Cu 为 1 个完整 GND 轮廓、0 条信号走线；In2.Cu 的 85 段走线全部为直流/低速线，5V_CM0 为 1 个完整轮廓，5V_BUCK 为 2 个轮廓（约 519.4 mm²，无孤立碎铜、连通性为 0，独立核验已接受）。
+- 关键模拟反馈 COMP_BUCK / COMP_RC：4.515 / 1.797 mm、全程 F.Cu、0 过孔。
+- PCB SHA-256：`f6164254fc8a17239e5c0df4b04ae5d9ff28539c5e0d6bcb592cd1d8802292d0`。
 
-- 板框 90 × 80 mm，4 层；142 个封装全部 F.Cu（单面贴装），坐标/旋转与布局冻结版 opt6 一致。
-- 走线 **3632 段**（F.Cu 2151 / B.Cu 1481），过孔 **653 个**（0.60 / 0.30 mm），总长 **4390.3 mm**；via-in-pad = 0；最小线宽 0.15 mm。
-- 叠层：嘉立创 **JLC04161H-3313**（4 层、1.6 mm、外层 1 oz / 内层 0.5 oz，不升铜厚）。
-- 表面处理：**LF-HASL**（job.gbrjob 已设置；下单可选 ENIG）。
-- 内层：In1.Cu 整面 GND；In2.Cu 为 5V_BUCK 与 5V_CM0 两个电源区（5V_CM0 含左上 x=0.3–8.8、y=18.0–20.5 半岛，CSI_CK 不再跨分割）。
-- 关键模拟反馈 COMP_BUCK / COMP_RC / FB_5V 全部 F.Cu 单层直连、0 过孔。
-
-## SI/PI 与收尾整改结果
+## SI/PI 与独立核验结果
 
 | 项目 | 结果 |
 |---|---|
-| SW_BUCK | 全部收回 F.Cu，0 过孔，19.16 mm，线宽 0.40 / 0.50 mm（原 26.12 mm、含 8.5 mm B.Cu + 2 过孔） |
-| CSI_D2_P / N | 56.99 / 57.00 mm，Δ = 0.01 mm，过孔 4 / 4（原 Δ11.92 mm、4 / 2） |
-| CSI_CK 跨分割 | In2.Cu 重构 5V_CM0 半岛 + 5V_BUCK 左边界收至 x=9.4，CK 底层走线全程位于连续 5V_CM0 铜皮上方 |
-| USB_DP / DN | 32.90 / 32.88 mm，Δ = 0.025 mm，过孔 4 / 4（原 Δ3.62 mm） |
-| 20V_PROTECTED | 0.35–0.60 mm（无 0.30 mm 段；0.60 占 68.2 mm、0.50 占 19.6 mm、0.40 占 21.8 mm） |
-| 20V_IR / PORT_VCC_FUSED | 0.35–0.50 mm |
-| PORT_VCC_RAW | 主干 0.35–0.50 mm；仅引脚扇出区保留 6 短段 0.25 mm（共 9.4 mm） |
-| 5V_BUCK | L1.2 → C6/C8 新增 F.Cu 0.80 mm 直连；过孔引线 0.50 mm；长竖段 0.40 mm |
-| 丝印 | 底部板名 `MotraCAM-CARRIER-V1.2` 1.0 mm 高、单行清晰、无叠字/无压焊盘 |
-| DFM 预检 | 铜到板边最小 0.50 mm；最密 SMD 焊盘边距 0.20 mm；过孔环宽 0.15 mm；PTH 676 / NPTH 8，均满足嘉立创标准 4 层工艺 |
+| CSI 6 线（CK / D0 / D1） | 全部 23.625 mm、F.Cu、0 过孔、0.000 mm 偏斜 |
+| USB_DP / DN | 26.524 / 26.397 mm、F.Cu、0 过孔、0.127 mm 偏斜 |
+| SDIO 6 线 | 全部 F.Cu、0 过孔、41.772–46.536 mm，最大偏斜 4.764 mm ≤ 5 mm |
+| CAM RS-422 TX 总长 | 42.333 / 41.307 mm（1 / 4 孔） |
+| CAM RS-422 RX 总长 | 32.888 / 32.209 mm（2 / 2 孔；CAM_RX_N 10.90 mm 在 In2.Cu） |
+| 功率线宽 | PORT_VCC_RAW/FUSED、20V_PROTECTED、20V_IR、SW_BUCK 以 0.25 mm 为主；首板实测满载温升，V1.4 评估加宽至 0.5–0.8 mm |
 
-## 出 Gerber 前仍需确认的 4 项外部/结构项
+## 制造包
 
-1. **CM0 2-lane CSI 映射**：当前按 D1+D2 布线，需确认官方模块/设备树不是 D0+D1。
-2. **J1（1.0 mm FPC15）触点朝向**：上接还是下接。
-3. **J6（CTRL5）** 最终连接器型号与针序。
-4. **J5（microSD）与 L1 的 0.28 mm 装配间隙**、插卡方向与高度是否干涉。
+目录：`manufacturing/V13_final/`
 
-下单备注：JLC04161H-3313 叠层；LF-HASL 或 ENIG；阻抗要求 USB 差分 90 Ω、RS-422 与 CSI 差分 100 Ω。
+- `Gerber/`：11 层 Gerber + job 文件（ENIG，1.6 mm，4 层）。
+- `Drill/`：PTH 535 孔 / NPTH 8 孔拆分文件、孔位图与钻孔报告（PTH/NPTH 文件头分别为 `Plated` / `NonPlated`）。
+- `BOM_grouped.csv`：96 行 / 103 颗；`BOM_components.csv`：142 个板级封装明细；`CPL_TOP.csv`：103 行（与 BOM 逐位号/值/封装一致）；`CPL_BOTTOM.csv`：仅表头。
+- `Assembly.pdf`、`DRC_final.json`、顶面渲染图、`README.md`、`交付说明与最终报告.md`、`MANIFEST-SHA256.txt`、`MotraCAM-CARRIER-V1.3_制造包.zip`。
+
+> 下单和贴装只使用 `manufacturing/V13_final/`；不要混用 `output/review_v12_routed/` 的旧版 V1.2 制造文件。
+
+## 下单/联调前仍需确认
+
+1. **J1（1.00 mm FPC15 上接/下接）** 与 **J6（CTRL5 实物针序/连接器型号）**：当前仍为 `*_PENDING` 封装，下单前必须按实物确认。
+2. **`piCore-16.0.0` 下 `bcm2835-unicam.ko` 采集验证**：并行推进，不阻塞首版打样。
+3. **首板联调**：CAM RS-422 实测 8 MBaud / 5 m 误码率；满载实测 U1/L1/D3、20V_PROTECTED、SW_BUCK 温升。
+4. **阻抗与 DFM**：USB 90 Ω、RS-422/CSI 100 Ω 为设计目标，未做板厂阻抗条实测；板厂 DFM 与首板电气实测保持 OPEN。
 
 ## 仓库内容
 
-- `kicad/V1.2/`：最终 KiCad 9 工程（建议直接打开 `MotraCAM-CARRIER-V1.2.kicad_pcb` / `.kicad_pro`）。
-- `kicad/` 其余文件：V1.1 阶段性工程（历史基线，不投板）。
-- `lib/`：MotraCAM 符号库与封装库（`kicad/V1.2/*-lib-table` 使用相对路径引用）。
-- `docs/`：接口冻结、原理图架构、电源树、布局评审等设计文档。
-- `output/review_v12_routed/`：最终审核包内容（DRC 报告、渲染图、坐标/网表、DFM 预检、制造文件）。
-- `scripts/`：布局/布线/整改/检查/导出脚本（依赖 chroot 内 `/work` 挂载与 KiCad 9 pcbnew，仅作过程复现参考）。
-- `reference/`：CM0 官方数据手册与引脚表（只读参考资料）。
-
-最终审核说明见 `output/review_v12_routed/评审说明-V1.2整板布线终审.md`；DFM 与下单参数见 `output/review_v12_routed/DFM预检与制造备注.md` 与 `output/review_v12_routed/manufacturing/制造备注-下单参数.txt`。
+- `kicad/V1.3/`：当前正式 KiCad 10 工程（`MotraCAM-CARRIER-V1.3.kicad_pcb` / `.kicad_pro` / 分层原理图）。
+- `kicad/V1.2/`：V1.2 历史工程（90 × 80 mm，仅存档）。
+- `manufacturing/V13_final/`：V1.3 正式制造交付包。
+- `output/review_v12_routed/`：V1.2 历史审核包，不用于投板。
+- `docs/`、`lib/`、`scripts/`、`reference/`：设计文档、符号/封装库、过程脚本与参考资料。
 
 ## 许可与使用
 
