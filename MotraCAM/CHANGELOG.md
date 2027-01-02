@@ -2,7 +2,17 @@
 
 ## v1.3.0 — 2027-01-02
 
-首版验证板打样发布版本（90 × 90 mm，4 层 ENIG），分支 `motracam-v1.3-relayout90` 提交 `654419a`。
+首版验证板打样发布版本（90 × 90 mm，4 层 ENIG），基线为分支 `motracam-v1.3-relayout90` 提交 `654419a`；2027-01-02 在不改板框/布局/铜皮的前提下完成 P0 电源保护与 DNP 整改（V1.3 同版号制造包更新）。
+
+### 2027-01-02 P0 整改（V1.3 临时无铜皮改法）
+
+- 5V_BUCK 设定点由约 4.98 V 下移到约 4.888 V：`R4=51.1k 0.1%`、`R5=10k 0.1%`（最坏静态约 4.83–4.95 V，满足 CM0 4.75–5.25 V）。
+- 5V OVP 下限抬到约 5.01 V、上限约 5.20 V：`R14=100k 0.1%`、`R15=30.9k 0.1%`，与 5V_BUCK 最坏上限保留约 60 mV 以上间隔。V1.4 建议加独立精密 OVP 以恢复 5.00 V 标称。
+- UVLO：`R8=36.5k 1%`，最坏 EN 约 1.28 V > TPS25947 `V_UVLO(max)` 1.228 V，开启门限标称约 4.49 V。
+- 限流：`R19=931R 1%`，按 TPS25947 `ILIM≈3334/R(kΩ/A)`，典型约 3.58 A、最小约 3.2 A，满足 ICD ≥3 A 峰值（不采用 `问题0102.md` 的 1.27k，其最小约 2.4 A 不满足 ≥3 A）。
+- DNP：`R32`（120R RX 端接）、`R40`（0R STROBE_SENSOR→SEL）原理图改 DNP + `in_bom no`，PCB 置 DNP/不进 BOM/不进位置文件，从 BOM 与 CPL 排除。
+- 复验：`kicad-cli pcb drc --severity-all --schematic-parity` 仍为 0/0/0；版图几何未改，仍为 142 footprints / 543 pads / 3349 tracks / 512 vias。
+- 未在本轮修改：`R1/R2` 20V 开启窗口仍约 14–17 V（规格 15.5–16.5 V，V1.4 加比较器）；J1/J6 仍为 PENDING 占位封装。
 
 ### 封板与核验
 
@@ -11,7 +21,7 @@
 - 内层：In1.Cu GND 1 个完整轮廓、0 信号走线；In2.Cu 85 段直流/低速线，5V_CM0 1 个轮廓，5V_BUCK 2 个轮廓（约 519.4 mm²，无孤立碎铜，独立核验接受）。
 - 高速：CSI 6 线 23.625 mm / 0 过孔 / 0 偏斜；USB 26.524/26.397 mm、Δ0.127 mm；SDIO F.Cu 0 过孔、最大偏斜 4.764 mm。
 - 模拟反馈：COMP_BUCK 4.515 mm、COMP_RC 1.797 mm，全程 F.Cu、0 过孔。
-- 制造包：`manufacturing/V13_final/`（11 层 Gerber + job、PTH 535 / NPTH 8 拆分钻孔、BOM 103 颗、CPL 103 行、Assembly.pdf、DRC_final.json、顶面渲染、报告、MANIFEST 与 zip）。
+- 制造包：`manufacturing/V13_final/`（11 层 Gerber + job、PTH 535 / NPTH 8 拆分钻孔、BOM_grouped 95 行/101 颗、BOM_components 140 行、CPL 101 行、Assembly.pdf、DRC_final.json、顶面渲染、报告、MANIFEST 与 zip）。
 
 ### 首板验证重点
 

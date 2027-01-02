@@ -1414,7 +1414,7 @@
 	(wire (pts (xy 430.53 114.30) (xy 430.53 116.84)) (stroke (width 0) (type default)) (uuid "a001297e-e105-516c-ab54-f50818c23c10"))
 	(symbol
 		(lib_id "Device:R") (at 430.53 180.34 0) (unit 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp yes)
 		(uuid "9f6fb421-5ffb-5762-a3bf-1259963344bb")
 		(property "Reference" "R40" (at 430.53 177.34 0) (effects (font (size 1.0 1.0))))
 		(property "Value" "0R STROBE_SENSOR -> SEL (DNP)" (at 430.53 183.34 0) (effects (font (size 1.0 1.0))))

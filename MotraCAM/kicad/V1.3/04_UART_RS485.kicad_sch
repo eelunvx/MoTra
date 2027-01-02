@@ -1401,7 +1401,7 @@
 	(no_connect (at 195.58 198.12) (uuid "357ce15c-0dc8-5bf0-a826-0857baaad02a"))
 	(symbol
 		(lib_id "Device:R") (at 330.20 190.50 0) (unit 1)
-		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(exclude_from_sim no) (in_bom no) (on_board yes) (dnp yes)
 		(uuid "c16522b5-1183-5ebe-bb1b-68ecf6ed8044")
 		(property "Reference" "R32" (at 330.20 187.50 0) (effects (font (size 1.0 1.0))))
 		(property "Value" "120R 1% DNP (RX terminal)" (at 330.20 193.50 0) (effects (font (size 1.0 1.0))))

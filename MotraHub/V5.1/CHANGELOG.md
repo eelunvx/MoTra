@@ -1,6 +1,14 @@
 # MotraHub-8PORT V5.1 变更记录
 
-日期：2027-01-01
+日期：2027-01-02
+
+## 2027-01-02 审核整改（V5.1 同版号制造包更新）
+
+1. **端口限流下调**：`R28–R35` 由 `20k 1% / 0.57A` 改为 `24k 1% / 0.50A`（原理图、PCB、BOM 同步）；8 口限流合计 8×0.50 A + 0.85 A 辅助 = 4.85 A，低于原 5.41 A，避免超过 5 A 输入预算；仍建议输入按 6 A/120 W 留量或增加总输入电流监测。
+2. **J3 输入连接器更换**：由 `AMASS_XT30PW-M` 换为 `DORABO DB2ERC-5.08-2P-BK`（5.08 mm 右弯插拔式端子，LCSC C430456；此前 C426101 记录有误，以 C430456 为准）。新建 `lib/CTRL-8PORT.pretty/DORABO_DB2ERC-5.08-2P-BK.kicad_mod`，2 个 PTH 1.70 mm 焊盘；J3 放置 (150.0,70.0) rot90，pin1=GND、pin2=EXT_CONN_VBUS，本体前沿与板边齐。
+3. **版本同步/必填项**：同步 `PWR_INPUT_PD_MUX.kicad_sch`、`PORT_CH1_8.kicad_sch`、PCB；删除旧 XT30 的 2 个安装孔与 2 个冲突 GND via，新增 3.0 mm F.Cu 短走线并重灌全部铜区；重导 Gerber、PTH/NPTH、BOM、CPL、Assembly.pdf、DRC_final.json 与渲染图。
+4. **复验**：DRC **0 violations / 0 unconnected / 0 schematic_parity**；版图统计 275 footprints / 1140 pads / 3801 track segments / 1203 vias；钻孔 PTH 1297 孔 / NPTH 22 孔；BOM_components 274 行非 DNP、BOM_grouped 79 行/251 颗、CPL 251 行。
+5. **最终 PCB SHA-256**：`8f14aea3f96db02c77ba3dd5c1b5850f9c555a13476925673f90985e61a02b78`。
 
 ## 相对 V5.0（09ac901）的主要变更
 
@@ -32,4 +40,4 @@
 ## 复核结果
 
 - `kicad-cli pcb drc --format json --severity-all --schematic-parity`：**0 violations / 0 unconnected / 0 schematic_parity**。
-- 最终 PCB SHA-256：`A41DBF2D3069B75A882B76EA9B07AD030614D0AFF3CB5EF15CDE2EFBA5BBC8FA`。
+- 最终 PCB SHA-256：`8f14aea3f96db02c77ba3dd5c1b5850f9c555a13476925673f90985e61a02b78`。

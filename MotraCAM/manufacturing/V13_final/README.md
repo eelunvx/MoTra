@@ -2,7 +2,7 @@
 
 日期：2027-01-02
 
-状态：**V1.3 首版验证板制造发布版**。分支 `motracam-v1.3-relayout90`，提交 `654419a`；正式 PCB 为 `MotraCAM/kicad/V1.3/MotraCAM-CARRIER-V1.3.kicad_pcb`。
+状态：**V1.3 首版验证板制造发布版（含 2027-01-02 P0 电源保护/DNP 整改）**。基线为分支 `motracam-v1.3-relayout90` 提交 `654419a`；2027-01-02 在不改板框/布局/铜皮的前提下更新原理图/PCB 参数与 DNP、重导制造文件；正式 PCB 为 `MotraCAM/kicad/V1.3/MotraCAM-CARRIER-V1.3.kicad_pcb`。
 
 > 下单和贴装只使用本目录 `MotraCAM/manufacturing/V13_final/` 的制造文件，不要混用 `MotraCAM/output/review_v12_routed/` 等旧版制造包。
 
@@ -10,8 +10,9 @@
 
 - **DRC 全清零**：`kicad-cli pcb drc --severity-all --schematic-parity` 实测 **0 violations / 0 unconnected / 0 schematic_parity**（沿用工程既有 7 项 ignored_checks）。
 - **板框/叠层**：90 × 90 mm，4 层 FR4，1.6 mm，外层 1 oz / 内层 0.5 oz；铜面处理 **ENIG**；`job.gbrjob` 中板厚 1.6 mm、Finish ENIG、LayerNumber 4。
-- **版图统计**：142 footprints / 543 pads / 3349 track segments / 512 vias。走线分段：F.Cu 2056 / B.Cu 1208 / In2.Cu(PWR) 85。过孔：0.60/0.30 mm × 500、0.50/0.30 mm × 7、0.70/0.35 mm × 3、0.80/0.40 mm × 2。
-- **PCB SHA-256**：`f6164254fc8a17239e5c0df4b04ae5d9ff28539c5e0d6bcb592cd1d8802292d0`。
+- **版图统计**：142 footprints / 543 pads / 3349 track segments / 512 vias（整改未改布局/铜皮）。走线分段：F.Cu 2056 / B.Cu 1208 / In2.Cu(PWR) 85。过孔：0.60/0.30 mm × 500、0.50/0.30 mm × 7、0.70/0.35 mm × 3、0.80/0.40 mm × 2。
+- **电源保护/DNP 整改（2027-01-02，无铜皮改法）**：`R4=51.1k 0.1%`、`R5=10k 0.1%`（5V_BUCK 约 4.888 V，最坏约 4.83–4.95 V）；`R14=100k 0.1%`、`R15=30.9k 0.1%`（OVP 约 5.01–5.20 V）；`R8=36.5k 1%`（UVLO 最坏 EN 约 1.28 V > 1.228 V）；`R19=931R 1%`（限流典型约 3.58 A、最小约 3.2 A）；`R32`、`R40` 标 DNP 且不进 BOM/CPL。
+- **PCB SHA-256**：`5715d730839ef4ddc566b59650faea4396ccabc8f5be6379743b32d7db82b0a1`。
 - **根原理图 SHA-256**：`5a6779f49328aae6b0321fab7dfdd49beb44e7f4c04a8b7a0a94f5fe79466438`。
 
 ## 内层铜皮（独立核验已接受的首版形态）
@@ -36,9 +37,9 @@
 |---|---|
 | `Gerber/` | 11 层 Gerber：F.Cu、GND(In1)、PWR(In2)、B.Cu、F.Mask、B.Mask、F.Silkscreen、B.Silkscreen、F.Paste、B.Paste、Edge.Cuts + `MotraCAM-CARRIER-V1.3-job.gbrjob` |
 | `Drill/` | 独立 PTH/NPTH Excellon、钻孔报告与孔位图：`*-PTH.drl`、`*-NPTH.drl`、`*-PTH-drl_map.gbr`、`*-NPTH-drl_map.gbr`、`*-drill.rpt` |
-| `BOM_grouped.csv` | 采购/贴装分组 BOM：96 行、合计 103 颗（按 Value/Footprint 分组，排除测试点、安装孔与 DNP） |
-| `BOM_components.csv` | 142 个板级封装明细（位号、值、封装、面别、坐标、旋转角；含测试点与安装孔） |
-| `CPL_TOP.csv` | KiCad 10 顶层坐标文件 103 行，与 `BOM_grouped.csv` 逐位号一致 |
+| `BOM_grouped.csv` | 采购/贴装分组 BOM：95 行、合计 101 颗（按 Value/Footprint 分组，排除 2 颗 DNP、35 个测试点与 4 个 M3 安装孔） |
+| `BOM_components.csv` | 140 行非 DNP 板级封装明细（位号、值、封装、面别、坐标、旋转角；全板 142 个封装，剔除 R32/R40 DNP；含测试点与安装孔） |
+| `CPL_TOP.csv` | KiCad 10 顶层坐标文件 101 行，与 `BOM_grouped.csv` 逐位号一致 |
 | `CPL_BOTTOM.csv` | 仅表头（全板无背面贴装件） |
 | `Assembly.pdf` | F.Silkscreen + F.Fab + Edge.Cuts 单页装配图 |
 | `DRC_final.json` | 正式工程最终 DRC 原始 JSON（0/0/0） |
@@ -57,11 +58,12 @@
 
 1. **J1（1.00 mm FPC15 上接/下接）**：实物连接器型号与触点朝向必须与当前 `LT9281_FPC15_PENDING` 封装一致后下单。
 2. **J6（CTRL5 实物针序/连接器型号）**：当前仍为 `LT9281_CTRL5_PENDING` 占位封装，需按实物核实针序与封装。
-3. **THT 器件**：`J3`（RJ45 20V INPUT）、`J4`（IR-RING 4-PIN）、`J6` 为通孔件，已列入 BOM/CPL 组装清单，请按焊接工艺手焊或另行确认装配方式；其余 100 个为表贴件，全在顶层。
-4. **阻抗与实测**：USB 90 Ω / RS-422 与 CSI 100 Ω 为设计目标，未做板厂阻抗条实测；首板按报告中的联调项目实测。
-5. **固件并行验证**：`piCore-16.0.0` 下 `bcm2835-unicam.ko` 采集验证与本制造包并行推进，不阻塞首版 PCB 打样。
+3. **THT 器件**：`J3`（RJ45 20V INPUT）、`J4`（IR-RING 4-PIN）、`J6` 为通孔件，已列入 BOM/CPL 组装清单，请按焊接工艺手焊或另行确认装配方式；其余 98 颗为表贴件，全在顶层。`R32`、`R40` 为 DNP，不贴装、不在 BOM/CPL 中。
+4. **R1/R2 20V 开启窗口**：当前简单分压最坏约 14–17 V，未满足 ICD 15.5–16.5 V；V1.3 仅记录偏差，V1.4 需加外部比较器/监控实现窗口。
+5. **阻抗与实测**：USB 90 Ω / RS-422 与 CSI 100 Ω 为设计目标，未做板厂阻抗条实测；首板按报告中的联调项目实测。
+6. **固件并行验证**：`piCore-16.0.0` 下 `bcm2835-unicam.ko` 采集验证与本制造包并行推进，不阻塞首版 PCB 打样。
 
 ## 版本来源
 
-- 分支：`motracam-v1.3-relayout90`，提交 `654419a`（正式封板提交）。
+- 基线：分支 `motracam-v1.3-relayout90`，提交 `654419a`（正式封板提交）；2027-01-02 在 `main` 上完成电源保护/DNP 整改并重导制造文件。
 - 依据：独立全量核验已通过，准予进入首版验证板打样；In2.Cu 85 段低速/直流走线与 5V_BUCK 2 轮廓形态已明确接受。
