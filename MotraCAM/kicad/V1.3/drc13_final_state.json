@@ -1,0 +1,207 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2027-01-01T20:06:11",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "PTH inside courtyard",
+            "key": "pth_inside_courtyard"
+        },
+        {
+            "description": "NPTH inside courtyard",
+            "key": "npth_inside_courtyard"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "schematic_parity": [],
+    "source": "MotraCAM-CARRIER-V1.3.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [UART_MCU_RX] (F.Cu), 长度: 0.4801 mm",
+                    "pos": {
+                        "x": 63.6,
+                        "y": 53.8
+                    },
+                    "uuid": "a1b0df4c-b682-4584-83d7-5469d6ad8380"
+                },
+                {
+                    "description": "F.Cu 上 U7 的焊盘 2 [UART_MCU_RX]",
+                    "pos": {
+                        "x": 43.525,
+                        "y": 10.46
+                    },
+                    "uuid": "9891f1d6-e4f8-432a-886f-f548c4cdd200"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "走线 [UART_MCU_RX] (F.Cu), 长度: 0.4123 mm",
+                    "pos": {
+                        "x": 66.099999,
+                        "y": 53.8
+                    },
+                    "uuid": "6c6f3aab-1a66-4287-8668-70868b91b0e8"
+                },
+                {
+                    "description": "过孔 [UART_MCU_RX] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 71.8,
+                        "y": 62.4
+                    },
+                    "uuid": "34df00b2-5a67-44ab-bdb7-59eb53bea044"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 8 [CSI_CK_N]",
+                    "pos": {
+                        "x": 5.91,
+                        "y": 19.7
+                    },
+                    "uuid": "62bcee3a-b203-489c-98a0-43925968f34c"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 53 [CSI_CK_N]",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 56.0
+                    },
+                    "uuid": "e286bdd8-b8b6-45ce-9ee8-1aba6cd66ab6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 10 [CSI_D1_P]",
+                    "pos": {
+                        "x": 5.91,
+                        "y": 21.7
+                    },
+                    "uuid": "09edbe9a-f0bb-4724-945e-653bc5562e7e"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 55 [CSI_D1_P]",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 56.0
+                    },
+                    "uuid": "44b5846d-3404-4372-a766-81cf40224080"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 11 [CSI_D1_N]",
+                    "pos": {
+                        "x": 5.91,
+                        "y": 22.7
+                    },
+                    "uuid": "05200647-33d4-41f7-a28e-2146631a75a2"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 56 [CSI_D1_N]",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 56.0
+                    },
+                    "uuid": "ba3e801f-e47c-4f73-9cd6-d1380cf43857"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 13 [CSI_D0_P]",
+                    "pos": {
+                        "x": 5.91,
+                        "y": 24.7
+                    },
+                    "uuid": "bc3d23fd-6bfc-466b-9c25-12f0abf6d9a8"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 58 [CSI_D0_P]",
+                    "pos": {
+                        "x": 42.0,
+                        "y": 56.0
+                    },
+                    "uuid": "c347ea75-b005-48fd-bafd-47f8d520d71f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 14 [CSI_D0_N]",
+                    "pos": {
+                        "x": 5.91,
+                        "y": 25.7
+                    },
+                    "uuid": "8139a73b-1712-4b92-bdfb-9a24bf25a7e1"
+                },
+                {
+                    "description": "F.Cu 上 U6 的焊盘 59 [CSI_D0_N]",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 56.0
+                    },
+                    "uuid": "0cfa3d70-66f2-4d5b-95d6-23499a715708"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": []
+}
