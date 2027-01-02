@@ -94,7 +94,7 @@
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
 			)
-			(copper_finish "HASL")
+			(copper_finish "ENIG")
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
@@ -25081,6 +25081,28 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "64218480-e899-48ca-867c-f753f821f652")
+	)
+	(gr_text "NOT PoE"
+		(at 47.5 19.9 0)
+		(layer "F.SilkS")
+		(uuid "1e67cbe6-48a5-411e-b897-0837e47725f2")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "20V NON-STANDARD"
+		(at 52 18.2 0)
+		(layer "F.SilkS")
+		(uuid "5d44f93c-577f-463d-a9ed-bd4bf4d8518e")
+		(effects
+			(font
+				(size 0.8 0.6)
+				(thickness 0.1)
+			)
+		)
 	)
 	(gr_text "J1/J6 PACKAGE PENDING - NOT FOR RELEASE"
 		(at 40 19.5 0)
